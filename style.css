@@ -1,0 +1,83 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: 'Inter';
+    box-sizing: border-box;
+}
+body{
+    background: hsl(0, 0%, 8%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 0 20px;
+}
+.card{
+    background: hsl(0, 0%, 12%);
+    max-width: 375px;
+    width: 100%;
+    border-radius: 20px;
+    align-items: center;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+img{
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;
+    margin-bottom: 20px;
+}
+h1{
+    color: hsl(0, 0%, 100%);
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+.place{
+    color: hsl(75, 94%, 57%);
+    font-size: 12px;
+    margin-bottom: 22px;
+}
+.desc{
+    color: hsl(0, 0%, 80%);
+    font-family: sans-serif;
+    font-size: 12px;
+    margin-bottom: 20px;
+}
+.links{
+    width: 100%;
+    perspective: 800px;
+}
+.links a{
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    display: flex;
+    margin-bottom: 15px;
+    background: hsl(0, 0%, 19%);
+    border-radius: 8px;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 0;
+    font-weight: 700;
+    font-size: 14px;
+    transition: all 0.3s ease-in-out;
+}
+.card:hover{
+transform: translateY(-10px) ;
+box-shadow: 0 15px 30px rgba(0, 0, 0, 0.5);
+
+}
+.card:active{
+    transform: scale(0.98);
+}
+a:hover{
+    background: hsl(75, 65%, 44%);
+    transform: scale(0.95) rotateY(-20deg);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.5);
+    color: black;
+}
+.links a:last-child{
+    margin-bottom: 0px;
+}
